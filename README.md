@@ -11,14 +11,21 @@ The **`slide-tools`** plugin bundles two skills that work as a pipeline:
 
 ## Install
 
-In Claude Code:
+In Claude Code, run these **two commands one at a time** — enter the first, let it finish, then enter the second. Pasting both into the `/plugin` prompt at once will fail.
+
+**Step 1 — add the marketplace:**
 
 ```
 /plugin marketplace add whatfontisthis/claude-slide-tools
+```
+
+**Step 2 — install the plugin:**
+
+```
 /plugin install slide-tools@claude-slide-tools
 ```
 
-Or from the CLI:
+Or, from your terminal (these can be pasted together):
 
 ```bash
 claude plugin marketplace add whatfontisthis/claude-slide-tools
