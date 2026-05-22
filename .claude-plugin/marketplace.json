@@ -1,0 +1,23 @@
+{
+  "name": "claude-slide-tools",
+  "owner": {
+    "name": "whatfontisthis",
+    "url": "https://github.com/whatfontisthis"
+  },
+  "metadata": {
+    "description": "Tools for building polished HTML slide decks and converting them into editable PowerPoint.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "slide-tools",
+      "source": "./slide-tools",
+      "description": "Build corporate-editorial HTML slide decks and convert them into genuinely editable native PowerPoint .pptx files.",
+      "version": "1.0.0",
+      "author": { "name": "whatfontisthis" },
+      "homepage": "https://github.com/whatfontisthis/claude-slide-tools",
+      "license": "MIT",
+      "keywords": ["slides", "presentation", "pptx", "powerpoint", "deck", "earnings"]
+    }
+  ]
+}

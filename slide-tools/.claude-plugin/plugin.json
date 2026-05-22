@@ -1,0 +1,12 @@
+{
+  "name": "slide-tools",
+  "description": "Build corporate-editorial HTML slide decks and convert them into genuinely editable native PowerPoint .pptx files. Bundles two skills: business-slide-maker (authoring) and editable-pptx-from-deck (HTML deck to native .pptx).",
+  "version": "1.0.0",
+  "author": {
+    "name": "whatfontisthis",
+    "url": "https://github.com/whatfontisthis"
+  },
+  "homepage": "https://github.com/whatfontisthis/claude-slide-tools",
+  "license": "MIT",
+  "keywords": ["slides", "presentation", "pptx", "powerpoint", "deck", "earnings"]
+}

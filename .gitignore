@@ -1,0 +1,13 @@
+# Python (editable-pptx-from-deck runs Python tooling)
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+
+# Build / verification artifacts
+_check/
+*.pptx
